@@ -21,3 +21,6 @@ With no `--csv` it uses a **synthetic** series (trend + weekly + yearly seasonal
 metrics describe the generator, not real sales. A good real dataset: Kaggle *Store Item Demand Forecasting Challenge*
 (aggregate `sales` by `date` first). Note that on the synthetic data Ridge beats the baseline while Gradient Boosting
 does not - model choice should be validated on your own data.
+
+## Dataset
+Source, size and download steps: [`data/README.md`](data/README.md).
